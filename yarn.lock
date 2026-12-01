@@ -7051,7 +7051,7 @@ __metadata:
     semantic-ui-css: "npm:^2.4.1"
     semantic-ui-vue: "npm:^0.11.0"
     style-loader: "npm:^3.3.2"
-    trakt.tv-browser: "https://github.com/sharkykh/trakt.tv-browser.git#semver:^8.2.1-4"
+    trakt.tv-browser: "https://github.com/sharkykh/trakt.tv-browser.git#semver:^8.3.1-1"
     vue: "npm:^2.7.16"
     vue-loader: "npm:^15.11.1"
     vuex: "npm:^3.6.2"
@@ -7063,13 +7063,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"trakt.tv-browser@https://github.com/sharkykh/trakt.tv-browser.git#semver:^8.2.1-4":
-  version: 8.2.1-4
-  resolution: "trakt.tv-browser@https://github.com/sharkykh/trakt.tv-browser.git#commit=dca12fce45a82e5ad5bb500e609a660cdef32fb3"
+"trakt.tv-browser@https://github.com/sharkykh/trakt.tv-browser.git#semver:^8.3.1-1":
+  version: 8.3.1-1
+  resolution: "trakt.tv-browser@https://github.com/sharkykh/trakt.tv-browser.git#commit=39c384fa0f468b24addbec2fae712d4b0511d53b"
   dependencies:
     ky: "npm:^1.14.3"
     randombytes: "npm:^2.1.0"
-  checksum: 10c0/7db2d7e198f2e3552c9d53ff4bac7da946bb255f5c66ed58c50b2c7ba9b8919292ba1404f558bb5cf571754b5471a6205313217dd2107ba7c0c4343e52e2911b
+  checksum: 10c0/35574e68353c64921c87988982dfa3d6c9ecf6fedb1a7e75349bbc09a2de972e7c80e170fd6a7bc42b38cbfae382c559e6621c8adc635487303cfaf0045bf114
   languageName: node
   linkType: hard
 
